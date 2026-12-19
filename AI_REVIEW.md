@@ -105,7 +105,7 @@ Important: Do NOT rewrite the code, do NOT optimize it, and do NOT provide fixed
 - I asked for a severity for every finding, which makes the response possible to classify.
 - I forbade rewrites and patches, as the assignment requires. The AI followed this; its response contains no code.
 
-The full response is in [`ai_review_output.md`](ai_review_output.md). It contains 37 numbered findings: 0 critical, 3 major, 9 minor, 6 style, and the rest positive or "correct" notes.
+The full response is in [`ai_review_output.md`](ai_review_output.md). It contains 41 numbered findings: 0 critical, 3 major, 11 minor, 8 style, and 19 positive or "correct" notes.
 
 ---
 
